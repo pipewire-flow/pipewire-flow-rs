@@ -5,7 +5,7 @@ here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 and both crates follow [Semantic Versioning](https://semver.org/) with their
 own version numbers. The C release each version binds is noted per entry.
 
-## [0.3.0] - Unreleased
+## [0.3.0] - 2026-11-29
 
 First published release. Versions 0.1 and 0.2 existed only in the
 repository and were never released.
